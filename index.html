@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alfred Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="effects.js" defer></script>
+</head>
+
+<body>
+    <!-- ==============================
+         Header / Navigation
+    ============================== -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="#">Alfred</a>
+            <nav class="nav" aria-label="Main navigation">
+                <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list">☰</button>
+                <ul id="nav-list" class="nav-list">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ==============================
+         Hero / Introduction
+    ============================== -->
+    <section id="hero" class="hero">
+        <div class="container hero-inner">
+            <div class="hero-text">
+                <h1>Hi, I’m <span class="highlight">Alfred</span></h1>
+                <p class="lead">Interested in web development with experience in HTML, CSS, and my own projects <br> in
+                    frontend development.</p>
+                <p>
+                    <a class="button" href="#projects"><strong>See my projects</strong></a>
+                    <a class="button button-outline" href="#contact"><strong>Contact me</strong></a>
+                </p>
+            </div>
+            <div class="hero-image">
+                <img class="avatar" src="bilder/sebbe.png" alt="Portrait of Steffe">
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================
+         About Me
+    ============================== -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>
+                My name is Alfred and I studied Science and Technology in high school, where I got to try both
+                programming and web development. During my studies, I discovered that I enjoy working practically and
+                creating things that actually work.
+                <br><br>
+                After three years, I chose to study a fourth year to gain more experience and try working with real
+                projects and internships. I enjoy learning new things and like the combination of technology,
+                problem-solving, and creativity that exists in web development.
+                <br><br>
+                Right now, I’m focusing on building my skills, developing within the field, and seeing where it might
+                lead in the future.
+            </p>
+        </div>
+    </section>
+
+    <!-- ==============================
+         Skills
+    ============================== -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <!-- Frontend -->
+                <div class="skill-card">
+                    <h3>Frontend</h3>
+                    <div class="bar html-bar" style="width: 55%;"><span>HTML: 55%</span></div>
+                    <div class="bar css-bar" style="width: 45%;"><span>CSS: 45%</span></div>
+                    <div class="bar js-bar" style="width: 20%;"><span>JavaScript: 20%</span></div>
+                </div>
+
+                <!-- Backend -->
+                <div class="skill-card">
+                    <h3>Backend</h3>
+                    <div class="bar laravel-bar" style="width: 40%;"><span>Laravel: 40%</span></div>
+                    <div class="bar php-bar" style="width: 20%;"><span>PHP: 20%</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================
+         Education
+    ============================== -->
+    <section id="education" class="section education">
+        <div class="container">
+            <h2>Education</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="year">2025 – Now</span>
+                    <div class="content">
+                        <h3>Fourth year - NTI Vetenskapsgymnasiet Gävle</h3>
+                        <p>I’m currently studying a fourth yeasr, where I dive deeper into programming and engineering. I chose to
+                            continue for a fourth year because it seemed interesting to work with programming along with
+                            an internship. It will also make me a certified secondary engineer, which means I’ll be able
+                            to get a job right after.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="year">2022 – 2025</span>
+                    <div class="content">
+                        <h3>High School - Science and Technology - NTI Vetenskapsgymnasiet Gävle</h3>
+                        <p>In high school, I studied the Technology program with a focus on Science and Technology. This
+                            gave me a solid foundation in both mathematics and physics. I chose technology because it
+                            sounded very interesting to work with programming, mathematics, physics, and other technical
+                            subjects.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="year">2018 – 2022</span>
+                    <div class="content">
+                        <h3>Middle School - Stora Sätraskolan</h3>
+                        <p>During middle school, my interest in technology grew as we worked more with technical
+                            projects. In 8th grade, I also did an internship at an IT service company where I learned
+                            about computers and saw how phones are repaired.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="year">2016 – 2018</span>
+                    <div class="content">
+                        <h3>Elementary School - Lilla Sätraskolan</h3>
+                        <p>During elementary school, I developed my curiosity and became better at working together in
+                            projects.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="year">2013 – 2016</span>
+                    <div class="content">
+                        <h3>Primary School - Ulvsätersskolan</h3>
+                        <p>During my first school years, I learned the basics of problem-solving and teamwork.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================
+         Projects
+    ============================== -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="projects-grid single-project">
+                <article class="project-card">
+                    <div class="project-thumb">
+                        <a href="http://schedule-maker-repo.test/" target="_blank"><img src="bilder/schembem.png"
+                                alt="Scheduling project" /></a>
+                    </div>
+                    <h3>Scheduling Project (Ongoing)</h3>
+                    <p>A system designed to make it easier to manage and organize schedules. Currently under
+                        development.</p>
+                    <p class="project-links">
+                        <a href="https://github.com/SebbeBengtson/schedule-maker-repo" target="_blank">
+                            <svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 005.47 7.59c.4.07.55-.17.55-.38
+                                0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13
+                                -.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95
+                                0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.57 7.57 0 012 0c1.53-1.03 2.2-.82 2.2-.82
+                                .44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2
+                                0 .21.15.46.55.38A8.001 8.001 0 0016 8c0-4.42-3.58-8-8-8z" />
+                            </svg>
+                            <span>Code</span>
+                        </a>
+                    </p>
+                </article>
+            </div>
+            <p class="coming-soon">More projects coming soon...</p>
+        </div>
+    </section>
+
+    <!-- ==============================
+         Contact
+    ============================== -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2>Contact</h2>
+            <p>Want to get in touch with me? Here’s how you can reach me directly.</p>
+
+            <div class="contact-info">
+                <div class="contact-item">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="currentColor"
+                        viewBox="0 0 16 16">
+                        <path d="M0 4a2 2 0 012-2h12a2 2 0 012 2v8a2 
+                    2 0 01-2 2H2a2 2 0 01-2-2V4zm2-.5a.5.5 
+                    0 00-.5.5v.217l6.5 3.9 6.5-3.9V4a.5.5 
+                    0 00-.5-.5H2zm12 9a.5.5 0 00.5-.5V6.383l-6.318 
+                    3.79a.5.5 0 01-.364.073.5.5 0 
+                    01-.364-.073L1.5 6.383V12.5a.5.5 
+                    0 00.5.5h12z" />
+                    </svg>
+                    <a href="mailto:alfred.andree@gmail.com">alfred.andree@gmail.com</a>
+                </div>
+
+                <div class="contact-item">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 16 16"
+                        fill="currentColor">
+                        <path
+                            d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 
+                    0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 
+                    1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 
+                    0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.59 7.59 0 012 0c1.53-1.03 
+                    2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 
+                    3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.001 8.001 0 0016 8c0-4.42-3.58-8-8-8z" />
+                    </svg>
+                    <a href="https://github.com/ApaSwe" target="_blank">github.com/ApaSwe</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>© <span id="year"></span> Alfred — Portfolio</p>
+        </div>
+    </footer>
+</body>
+
+</html>
